@@ -1,0 +1,2 @@
+var e=a=>({description:"Introducing Slate, our modern SaaS template designed specifically for technology businesses. With a clean and professional design, Slate makes it easy to showcase the features and benefits of your product to potential customers.",favicon:new URL("../../_cdn/images/ZzAiMkm3FGWPDnocwy5GRwUdKcY.svg").href,socialImage:new URL("../../_cdn/images/zN3dpJ21AHLx2rWhJhZo1S7MsA0.png").href,title:"Slate - Framer Website Template"}),s=e;export{s as a};
+//# sourceMappingURL=chunk-ZXVJQANF.mjs.map
